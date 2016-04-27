@@ -1,3 +1,7 @@
+# Compilers
+
+- [Compiler Explorer](http://gcc.godbolt.org/) &mdash; runs various compilers online and shows assembly
+
 # Performance
 
 - [Intel Intrinsics Guide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/#) &mdash; reference for SSE _etc._ intrinsics
