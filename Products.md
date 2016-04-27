@@ -1,3 +1,7 @@
+# Performance
+
+- [Intel Intrinsics Guide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/#) &mdash; reference for SSE _etc._ intrinsics
+
 # Database
 
 - [TinyDB](http://tinydb.readthedocs.org/en/latest/index.html#) &mdash; in-memory Python document database
