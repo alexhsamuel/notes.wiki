@@ -1,0 +1,8 @@
+# asyncio
+
+- [aiohttp](https://github.com/KeepSafe/aiohttp)&mdash;HTTP client and server for `asyncio`
+
+- [httptools](https://github.com/MagicStack/httptools)&mdash;alternative faster(?) HTTP for `asyncio`
+
+- [uvloop](https://github.com/MagicStack/uvloop)&mdash;fast event loop for `asyncio`
+
