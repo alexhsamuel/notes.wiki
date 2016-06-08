@@ -6,3 +6,7 @@
 
 - [uvloop](https://github.com/MagicStack/uvloop)&mdash;fast event loop for `asyncio`
 
+# data
+
+- [paratext](https://github.com/wiseio/paratext)&mdash;parallel CSV reader
+
