@@ -14,3 +14,7 @@
 # Formats
 
 - [Amazon Ion](http://amznlabs.github.io/ion-docs/index.html) &mdash; self-describing, no-codegen serialization format
+
+# Coding
+
+- [klipse](https://github.com/viebel/klipse) &mdash; live-evaluating in-browser JS, Ruby, Clojure, PHP
