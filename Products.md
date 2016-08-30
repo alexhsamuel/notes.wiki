@@ -10,6 +10,7 @@
 
 - [TinyDB](http://tinydb.readthedocs.org/en/latest/index.html#) &mdash; in-memory Python document database
 - [CodernityDB](http://labs.codernity.com/codernitydb/) &mdash; Python noSQL database
+- [HyperDex](http://hyperdex.org) &mdash; ACID noSQL database
 
 # Formats
 
