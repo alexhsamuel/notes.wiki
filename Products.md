@@ -23,3 +23,4 @@
 # Tools
 
 - [ntfy](https://github.com/dschep/ntfy) &mdash; desktop notification client
+- [Mattermost](https://www.mattermost.org) &mdash; open source Slack alternative
