@@ -1,6 +1,7 @@
 # Technical papers
 
 - [How to allocate memory](http://geocar.sdf1.org/alloc.html)
+- [LLVM and Python](http://dev.stephendiehl.com/numpile/)
 
 # Society / philosophy
 
