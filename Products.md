@@ -18,3 +18,7 @@
 # Coding
 
 - [klipse](https://github.com/viebel/klipse) &mdash; live-evaluating in-browser JS, Ruby, Clojure, PHP
+
+# Tools
+
+- [ntfy](https://github.com/dschep/ntfy) &mdash; desktop notification client
