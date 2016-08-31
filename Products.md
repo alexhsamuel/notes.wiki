@@ -25,3 +25,4 @@
 
 - [ntfy](https://github.com/dschep/ntfy) &mdash; desktop notification client
 - [Mattermost](https://www.mattermost.org) &mdash; open source Slack alternative
+- [CoderVault](https://github.com/codervault/codervault) &mdash; self-hosted Gist
