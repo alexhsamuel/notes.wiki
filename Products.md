@@ -14,6 +14,7 @@
 
 # Formats
 
+- [Zstandard](http://facebook.github.io/zstd/) &mdash; general-purpose compression to supplant zlib
 - [Amazon Ion](http://amznlabs.github.io/ion-docs/index.html) &mdash; self-describing, no-codegen serialization format
 
 # Coding
