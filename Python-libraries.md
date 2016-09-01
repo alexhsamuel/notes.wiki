@@ -1,3 +1,5 @@
+- [pystitch](https://pystitch.github.io/) &mdash; Markdown code expander
+
 # asyncio
 
 - [aiohttp](https://github.com/KeepSafe/aiohttp)&mdash;HTTP client and server for `asyncio`
@@ -9,4 +11,3 @@
 # data
 
 - [paratext](https://github.com/wiseio/paratext)&mdash;parallel CSV reader
-
