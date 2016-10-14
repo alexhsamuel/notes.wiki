@@ -1,3 +1,5 @@
+- [mypy](http://mypy-lang.org) &mdash; Static type checker
+
 - [pystitch](https://pystitch.github.io/) &mdash; Markdown code expander
 
 # asyncio
